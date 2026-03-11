@@ -1,0 +1,9 @@
+div:has(#Execute),
+#words {
+    display: inline;
+}
+
+#words {
+    margin-left: 9px;
+
+}
